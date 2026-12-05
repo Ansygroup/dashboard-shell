@@ -12,6 +12,7 @@
     "pushly": {
       "name": "dashboard-pushly",
       "vars": { "PRODUCT_NAME": "Pushly" },
+      "routes": [{ "pattern": "dash.pushly.cc.cd", "custom_domain": true }],
       "d1_databases": [
         { "binding": "DB", "database_name": "pushkit-db", "database_id": "10f62ccb-6d7b-4307-bc51-32c2b2971975" }
       ]
