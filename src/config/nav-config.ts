@@ -19,18 +19,10 @@ export const navGroups: NavGroup[] = [
         items: []
       },
       {
-        title: 'Product',
-        url: '/dashboard/product',
+        title: 'Sites',
+        url: '/dashboard/sites',
         icon: 'product',
-        shortcut: ['p', 'p'],
-        isActive: false,
-        items: []
-      },
-      {
-        title: 'Users',
-        url: '/dashboard/users',
-        icon: 'user',
-        shortcut: ['u', 'u'],
+        shortcut: ['s', 's'],
         isActive: false,
         items: []
       }

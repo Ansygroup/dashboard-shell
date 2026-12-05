@@ -1,14 +1,21 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "dash-shell",
+  "name": "dashboard-shell",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
-  "assets": {
-    "directory": ".open-next/assets",
-    "binding": "ASSETS"
-  },
-  "observability": { "enabled": true }
-  // Per product: add its own D1 binding here, e.g.
-  // "d1_databases": [{ "binding": "DB", "database_name": "pushkit-db", "database_id": "..." }]
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "observability": { "enabled": true },
+
+  // One shell, one deployment per product. Each env binds that product's own D1.
+  "env": {
+    "pushly": {
+      "name": "dashboard-pushly",
+      "d1_databases": [
+        { "binding": "DB", "database_name": "pushkit-db", "database_id": "10f62ccb-6d7b-4307-bc51-32c2b2971975" }
+      ]
+    }
+    // nexora:  d1 database "nexora"      8fc9343d-1be9-4da4-bd6d-0b9ede7f1350
+    // chatora: bind chatora's D1 when its dashboard is wired (keep chatora code out until then)
+  }
 }
