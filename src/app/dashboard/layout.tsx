@@ -10,7 +10,7 @@ import type { CSSProperties } from 'react';
 import { cookies } from 'next/headers';
 
 export const metadata: Metadata = {
-  title: 'Next Shadcn Dashboard Starter',
+  title: process.env.PRODUCT_NAME || 'Dashboard',
   description: 'Basic dashboard with Next.js and Shadcn',
   robots: {
     index: false,
