@@ -74,6 +74,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             `
           }}
         />
+        <script
+          defer
+          src='https://static.cloudflareinsights.com/beacon.min.js'
+          data-cf-beacon='{"token": "45497b39e5e8433e848f0d8cca9c5cda"}'
+        />
       </head>
       <body
         className={cn(
